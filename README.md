@@ -23,7 +23,7 @@
   </p>
 
   <p>
-    <sub>Dikembangkan oleh <b>Firdaus Satrio Utomo</b></sub>
+    <sub>Dikembangkan oleh <b>xsaai5dx</b></sub>
   </p>
 
   <p>
